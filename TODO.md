@@ -1,0 +1,6 @@
+- [x] Navigate to flutter_application_1 directory
+- [x] Initialize Git repository
+- [ ] Add all files to Git
+- [ ] Commit changes with initial message
+- [ ] Check if GitHub CLI (gh) is installed; install if not
+- [ ] Create a new public GitHub repository named 'flutter_application_1' and push the code
